@@ -1,0 +1,6 @@
+@TecnicasAvanzadas_HATEOAS_OrdersAPI_HostAddress = http://localhost:5257
+
+GET {{TecnicasAvanzadas_HATEOAS_OrdersAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
